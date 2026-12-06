@@ -1,0 +1,4 @@
+log_type,query_name,query_type,response_code,event_time
+DNS,google.com,A,NOERROR,
+DNS,ajd92jd9d.com,A,NOERROR,
+DNS,c2.maliciousdomain.com,A,NOERROR,

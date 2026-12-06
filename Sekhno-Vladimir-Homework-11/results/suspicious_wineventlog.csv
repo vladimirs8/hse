@@ -1,0 +1,23 @@
+log_type,event_code,detection,severity
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4656,Sensitive object handle request,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4688,Process creation - review,medium
+WinEventLog,4703,Privilege adjustment,high
+WinEventLog,4703,Privilege adjustment,high

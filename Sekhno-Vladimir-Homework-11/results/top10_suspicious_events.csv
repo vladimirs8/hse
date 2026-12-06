@@ -1,0 +1,5 @@
+event_type,count
+Privilege adjustment,12
+Process creation - review,9
+Dataset-flagged suspicious / beaconing DNS,2
+Sensitive object handle request,1

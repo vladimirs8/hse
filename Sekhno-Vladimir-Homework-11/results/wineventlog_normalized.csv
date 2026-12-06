@@ -1,0 +1,36 @@
+log_type,event_code,task_category,event_time,severity
+WinEventLog,4688,Process Creation,2016-08-28 16:02:21+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:21+00:00,Information
+WinEventLog,4624,Logon,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:20+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:19+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:19+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:19+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:19+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:19+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:19+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:18+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:18+00:00,Information
+WinEventLog,4624,Logon,2016-08-28 16:02:18+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:18+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:18+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:18+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4656,File System,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4689,Process Termination,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4688,Process Creation,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4703,Authorization Policy Change,2016-08-28 16:02:17+00:00,Information
+WinEventLog,4624,Logon,2016-08-28 16:02:17+00:00,Information

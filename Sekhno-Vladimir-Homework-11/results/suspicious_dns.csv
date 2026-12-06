@@ -1,0 +1,3 @@
+log_type,event_code,detection,severity,domain,query_type
+DNS,DNS,Dataset-flagged suspicious / beaconing DNS,medium,ajd92jd9d.com,A
+DNS,DNS,Dataset-flagged suspicious / beaconing DNS,medium,c2.maliciousdomain.com,A
