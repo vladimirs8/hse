@@ -1,0 +1,58 @@
+{
+  "dhcp.pcapng": {
+    "sha256": "e47f667c226a3f74ae033e488243399d1e31819c23b5ebe05d4b8377155a1666",
+    "packets": 4,
+    "ip_addresses": [
+      "0.0.0.0",
+      "192.168.0.1",
+      "192.168.0.10",
+      "255.255.255.255"
+    ],
+    "events": {
+      "DHCP Discover": 1,
+      "DHCP Offer": 1,
+      "DHCP Request": 1,
+      "DHCP ACK": 1
+    },
+    "dns_queries": 0,
+    "queries_by_domain": {},
+    "nxdomain_by_domain": {},
+    "queries_per_minute_utc": {
+      "2004-12-05T19:16": 0
+    }
+  },
+  "dns_lab.pcap": {
+    "sha256": "1202b0a8b2b3c1b7eb6f87cbc586e9ed5a84a6ef53c747d924c3af58e7ef9f67",
+    "packets": 27,
+    "ip_addresses": [
+      "192.0.2.10",
+      "192.0.2.53",
+      "192.0.2.80"
+    ],
+    "events": {
+      "DNS query": 12,
+      "DNS response": 12,
+      "TCP SYN": 1,
+      "TCP SYN-ACK": 1,
+      "TCP ACK": 1
+    },
+    "dns_queries": 12,
+    "queries_by_domain": {
+      "portal.example": 3,
+      "mail.example": 3,
+      "docs.example": 3,
+      "missing.example": 3
+    },
+    "nxdomain_by_domain": {
+      "missing.example": 3
+    },
+    "queries_per_minute_utc": {
+      "2026-10-05T09:00": 2,
+      "2026-10-05T09:01": 1,
+      "2026-10-05T09:02": 0,
+      "2026-10-05T09:03": 6,
+      "2026-10-05T09:04": 2,
+      "2026-10-05T09:05": 1
+    }
+  }
+}
