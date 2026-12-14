@@ -1,0 +1,10 @@
+config.json
+.env*
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.log
+!data/suricata.log
+private/
+.DS_Store

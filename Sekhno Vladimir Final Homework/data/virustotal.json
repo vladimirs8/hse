@@ -1,0 +1,74 @@
+[
+  {
+    "origin": "simulation",
+    "data": {
+      "id": "d10e9d9a58fa313da7072f035ba49ba89c9230579c3bdd0fa96daca47ad23012",
+      "type": "file",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "origin": "simulation",
+    "data": {
+      "id": "c7bb72538bfbce9ff435aca822248a38d931d32ebb1a9e0eafae1908cc29949a",
+      "type": "file",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 1
+        }
+      }
+    }
+  },
+  {
+    "origin": "simulation",
+    "data": {
+      "id": "e67216f4968981c3fd17d22df45df4f8812bbd94f4a6a52740b1c5fae7c69561",
+      "type": "file",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 2
+        }
+      }
+    }
+  },
+  {
+    "origin": "simulation",
+    "data": {
+      "id": "76565bf2ef136f4d9fd1179b77a848ab33064a280bbce542908d82cfae067449",
+      "type": "file",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 0
+        }
+      }
+    }
+  },
+  {
+    "origin": "VT documentation",
+    "data": {
+      "id": "3f6fa13af90cf967f0b5f5d07f413f9d1f39d2fa366f09ff760fcd3fd8bf6fbf",
+      "type": "file",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 3
+        }
+      }
+    }
+  },
+  {
+    "origin": "simulation",
+    "data": {
+      "id": "26b0b0d1f4a4bec79e3feff3e5e5aec48e9104c87c075822939fc032386fd758",
+      "type": "file",
+      "attributes": {
+        "last_analysis_stats": {
+          "malicious": 5
+        }
+      }
+    }
+  }
+]
